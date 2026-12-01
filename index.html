@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caltis Systems | Northern Kentucky HVAC & Plumbing Lead Rescue</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #3b82f6;
+            --border: #334155;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        p.subtitle {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+        }
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .price-box {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--text);
+            background: rgba(59, 130, 246, 0.1);
+            border-left: 4px solid var(--accent);
+            padding: 15px;
+            margin: 20px 0;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input, select, textarea {
+            padding: 12px;
+            border-radius: 4px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            font-size: 1rem;
+        }
+        button {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 14px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Caltis Systems</h1>
+            <p class="subtitle">Stop losing HVAC and plumbing jobs to voicemail in Northern Kentucky.</p>
+        </header>
+
+        <div class="card">
+            <h2>The Problem</h2>
+            <p>When local homeowners have an emergency pipe leak or HVAC failure, they call down the list of Google results. If you're on a job, at lunch, or after hours, their call goes to voicemail. They hang up and call your competitor.</p>
+            <p class="price-box">Every missed call is a $300–$1,500 repair job walking away.</p>
+        </div>
+
+        <div class="card">
+            <h2>The Solution: Lead Rescue</h2>
+            <ul>
+                <li><strong>Instant Missed-Call Text-Back:</strong> When a call misses your shop line, our system instantly texts the homeowner within 60 seconds ("Hey, saw you missed us! Need a service call or estimate?").</li>
+                <li><strong>Speed-to-Lead:</strong> Captures the prospect while they are still looking at your Google profile.</li>
+                <li><strong>Owner Alert:</strong> Sends an instant notification straight to your phone so you can lock in the booking.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Simple, Transparent Pricing</h2>
+            <ul>
+                <li><strong>Front Door — Missed-Call Audit ($99):</strong> A one-page audit of your exact phone line with two logged test calls and estimated lost revenue. Fully credited toward setup if you upgrade.</li>
+                <li><strong>Lead Rescue Install ($497 setup + $197/mo):</strong> Fully installed, A2P registered, and tested on your business line.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Request Your $99 Missed-Call Audit</h2>
+            <p>We will call your shop twice (during lunch and after hours), record the results, and send you the audit report.</p>
+            <form name="audit-request" method="POST" data-netlify="true">
+                <input type="text" name="business-name" placeholder="Shop / Business Name" required>
+                <input type="text" name="contact-name" placeholder="Owner Name" required>
+                <input type="tel" name="phone" placeholder="Business Phone Number" required>
+                <input type="text" name="city" placeholder="City (Boone, Kenton, or Campbell County)" required>
+                <button type="submit">Get My Audit ($99)</button>
+            </form>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Caltis Systems. Northern Kentucky. Contact: hello@caltisystems.com</p>
+        </footer>
+    </div>
+</body>
+</html>
