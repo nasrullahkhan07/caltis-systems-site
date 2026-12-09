@@ -160,13 +160,19 @@ section{padding:var(--section) 0}
 :root{--settle:cubic-bezier(.16,1,.3,1);--std:cubic-bezier(.2,0,0,1)}
 
 /* hero gradient: Calibration Light (D4) */
-.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,transparent 72%,#FFFBF2 100%),linear-gradient(90deg,rgba(255,106,0,.09) 0%,#FFFFFF 46%,rgba(17,34,54,.085) 100%),#fff}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,transparent 72%,#FFFBF2 100%),#fff}
 .hero>.wrap{position:relative;z-index:1}
-.hero::before,.hero::after{content:"";position:absolute;pointer-events:none;border-radius:50%;will-change:transform}
-.hero::before{width:62%;height:120%;left:-14%;top:-10%;background:radial-gradient(closest-side,rgba(255,138,40,.20),rgba(255,138,40,0));animation:driftA 26s ease-in-out infinite alternate}
-.hero::after{width:58%;height:120%;right:-16%;top:-6%;background:radial-gradient(closest-side,rgba(17,34,54,.14),rgba(17,34,54,0));animation:driftB 32s ease-in-out infinite alternate}
-@keyframes driftA{from{transform:translate3d(-4%,2%,0) scale(1)}to{transform:translate3d(16%,-6%,0) scale(1.12)}}
-@keyframes driftB{from{transform:translate3d(4%,-3%,0) scale(1.05)}to{transform:translate3d(-14%,5%,0) scale(.95)}}
+/* Glow lives around the image only; the text side stays clean white. Navy one side, Marigold the other. */
+.hero::before{content:"";position:absolute;pointer-events:none;will-change:transform;display:none}
+@media (min-width:768px){
+  .hero::before{display:block;width:58%;height:150%;left:50%;top:-25%;
+    background:radial-gradient(closest-side at 26% 50%,rgba(17,34,54,.26),rgba(17,34,54,0)),radial-gradient(closest-side at 74% 50%,rgba(255,122,20,.24),rgba(255,122,20,0));
+    animation:glideP 20s ease-in-out infinite,turnP 44s ease-in-out infinite}
+}
+/* position: calm drift, then a gentle glide to a new spot every 10 s */
+@keyframes glideP{0%{translate:0 0}35%{translate:2% 3%}50%{translate:-9% -6%}85%{translate:-7% -4%}100%{translate:0 0}}
+/* rotation: a slow turn up to 75 degrees and back, like a canvas */
+@keyframes turnP{0%,100%{rotate:-15deg}50%{rotate:60deg}}
 
 /* entrance + reveal (only when JS is present, so the page never hides without it) */
 .rise{animation:rise 600ms var(--settle) both;animation-delay:var(--d,0ms)}
@@ -276,7 +282,7 @@ section{padding:var(--section) 0}
   }
 }
 @media (prefers-reduced-motion:reduce){
-  .hero::before,.hero::after{animation:none!important}
+  .hero::before{animation:none!important}
   .rise,.mini,.tc u,.wire i{animation:none!important}
   .tc u{transform:none}
   .js .reveal,.js .demo .entry{opacity:1!important;transform:none!important;animation:none!important}
