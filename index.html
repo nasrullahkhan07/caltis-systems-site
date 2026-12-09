@@ -18,6 +18,7 @@
 <meta name="theme-color" content="#FFFFFF">
 <link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/home.css">
+<script src="/site.js" defer></script>
 </head>
 <body class="has-sticky">
 <a class="skip" href="#main">Skip to content</a>
@@ -37,32 +38,49 @@
 
 <main id="main">
 
-<!-- 01 Hero -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="copy">
-      <p class="label eyebrow">(HVAC + plumbing &middot; Northern Kentucky and Cincinnati)</p>
-      <h1>Technology that fits your business.</h1>
-      <hr class="rule">
-      <p class="lead">We set up and run missed-call text-back for HVAC and plumbing shops. Calls ring your shop as usual. We step in only when nobody picks up.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="/audit">Get the free audit</a>
-        <a class="btn btn-ghost" href="tel:+18597773811">Call (859) 777-3811</a>
+<!-- 01 Hero + 03 Problem share one scroll story: the media panel starts beside the hero copy,
+     slides left as the Problem section arrives, and parks beside it. Desktop only; phones and
+     reduced-motion get the static image in the hero. -->
+<div class="story">
+  <div class="rail" aria-hidden="true">
+    <div class="rail-in">
+      <!-- VIDEO-READY: when /media/hero.webm and /media/hero.mp4 exist, add data-webm="/media/hero.webm" data-mp4="/media/hero.mp4" to this element. -->
+      <div class="float" data-video>
+        <img src="/img/hero-marigold.jpg" alt="" width="480" height="455">
       </div>
-      <p class="note">Free. Two logged test calls, one-page result.</p>
     </div>
-    <div class="hero-img"><img src="/img/hero-marigold.jpg" alt="A marigold on a white dial marked with fine calibration lines" width="480" height="455"></div>
   </div>
-</section>
 
-<!-- 03 Problem -->
-<section class="bg-linen">
-  <div class="wrap">
-    <p class="label">(The problem)</p>
-    <div class="sec-head" style="margin-bottom:24px"><h2>A missed call is a job that goes to the next shop.</h2></div>
-    <p class="lead" style="max-width:560px">You&rsquo;re on a roof, under a sink, or off for the night. The caller doesn&rsquo;t wait.</p>
-  </div>
-</section>
+  <!-- 01 Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="copy">
+        <p class="label eyebrow rise" style="--d:0ms">(HVAC + plumbing &middot; Northern Kentucky and Cincinnati)</p>
+        <h1 class="rise" style="--d:80ms">Technology that fits your business.</h1>
+        <hr class="rule rise" style="--d:160ms">
+        <p class="lead rise" style="--d:240ms">We set up and run missed-call text-back for HVAC and plumbing shops. Calls ring your shop as usual. We step in only when nobody picks up.</p>
+        <div class="actions rise" style="--d:320ms">
+          <a class="btn btn-primary" href="/audit">Get the free audit</a>
+          <a class="btn btn-ghost" href="tel:+18597773811">Call (859) 777-3811</a>
+        </div>
+        <p class="note rise" style="--d:400ms">Free. Two logged test calls, one-page result.</p>
+      </div>
+      <div class="hero-img"><img src="/img/hero-marigold.jpg" alt="A marigold on a white dial marked with fine calibration lines" width="480" height="455"></div>
+      <div class="hero-spacer" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 03 Problem -->
+  <section class="bg-linen problem">
+    <div class="wrap">
+      <div class="problem-copy">
+        <p class="label reveal">(The problem)</p>
+        <h2 class="reveal" style="--d:60ms">A missed call is a job that goes to the next shop.</h2>
+        <p class="lead reveal" style="--d:120ms">You&rsquo;re on a roof, under a sink, or off for the night. The caller doesn&rsquo;t wait.</p>
+      </div>
+    </div>
+  </section>
+</div>
 
 <!-- 05 How it works -->
 <section id="how">
@@ -70,30 +88,40 @@
     <p class="label">(How it works)</p>
     <div class="sec-head"><h2>Set up once. Works every day.</h2></div>
     <div class="cards three">
-      <div class="card"><span class="n">01</span><h3>We set it up on your number</h3><p>We connect your existing line. Your crew learns nothing new.</p></div>
-      <div class="card"><span class="n">02</span><h3>We test it with real calls</h3><p>We place real test calls and check the text goes out and the alert lands.</p></div>
-      <div class="card"><span class="n">03</span><h3>It runs. You get every reply.</h3><p>Calls ring your shop as usual. When one is missed, the caller hears from your shop and you get the details.</p></div>
+      <!-- VIDEO-READY: each .card-media can swap its scene for a small looping clip (see /media notes in the PR). -->
+      <div class="card reveal" data-anim style="--d:0ms">
+        <div class="card-media" aria-hidden="true"><div class="s1"><span class="chip">Your number</span><span class="wire"><i></i></span><span class="chip dark">Caltis</span></div></div>
+        <span class="n">01</span><h3>We set it up on your number</h3><p>We connect your existing line. Your crew learns nothing new.</p>
+      </div>
+      <div class="card reveal" data-anim style="--d:100ms">
+        <div class="card-media" aria-hidden="true"><div class="s2"><div class="tc"><b>Test call 1</b><em>Lunch</em><u></u></div><div class="tc t2"><b>Test call 2</b><em>After hours</em><u></u></div></div></div>
+        <span class="n">02</span><h3>We test it with real calls</h3><p>We place real test calls and check the text goes out and the alert lands.</p>
+      </div>
+      <div class="card reveal" data-anim style="--d:200ms">
+        <div class="card-media" aria-hidden="true"><div class="s3"><div class="mini">Hi, you just called [Shop]. We&rsquo;re on a job and missed you.</div><div class="mini alert">Missed call, 12:34 PM</div></div></div>
+        <span class="n">03</span><h3>It runs. You get every reply.</h3><p>Calls ring your shop as usual. When one is missed, the caller hears from your shop and you get the details.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 06 Example call log -->
+<!-- 06 Example call log: plays in sequence when it scrolls into view (live HTML, no video needed) -->
 <section class="bg-linen" id="example">
   <div class="wrap">
-    <p class="label">(Example, not a real customer)</p>
-    <div class="sec-head"><h2>A missed call, start to finish.</h2></div>
-    <div class="cards two">
+    <p class="label reveal">(Example, not a real customer)</p>
+    <div class="sec-head reveal" style="--d:60ms"><h2>A missed call, start to finish.</h2></div>
+    <div class="cards two demo">
       <div class="card">
         <p class="label">(Example &middot; the caller&rsquo;s phone)</p>
-        <div class="entry"><div class="meta"><time>12:34 PM</time><span class="who">Missed call</span></div><p>Your line rings out. Nobody picks up.</p></div>
-        <div class="entry"><div class="meta"><time>12:35 PM</time><span class="who">Text from [Shop]</span></div><p>Hi, you just called [Shop]. We&rsquo;re on a job and missed you. Need a repair or a quote? Reply here. Reply STOP to opt out.</p></div>
-        <div class="entry"><div class="meta"><time>12:36 PM</time><span class="who">Caller</span></div><p>Water heater leaking.</p></div>
+        <div class="entry" style="--i:0"><div class="meta"><time>12:34 PM</time><span class="who">Missed call</span></div><p>Your line rings out. Nobody picks up.</p></div>
+        <div class="entry" style="--i:1"><div class="meta"><time>12:35 PM</time><span class="who">Text from [Shop]</span></div><p>Hi, you just called [Shop]. We&rsquo;re on a job and missed you. Need a repair or a quote? Reply here. Reply STOP to opt out.</p></div>
+        <div class="entry" style="--i:2"><div class="meta"><time>12:36 PM</time><span class="who">Caller</span></div><p>Water heater leaking.</p></div>
       </div>
       <div class="card">
         <p class="label">(Example &middot; your phone)</p>
-        <div class="entry"><div class="meta"><time>12:36 PM</time><span class="who">Alert</span></div><p>Missed call, 12:34 PM. They replied: &ldquo;Water heater leaking.&rdquo; Tap to call back.</p></div>
-        <div class="entry"><div class="meta"><time>12:41 PM</time><span class="who">You</span></div><p>Called back. Job booked for tomorrow, 8 AM.</p></div>
-        <p class="foot">Every missed call is logged with its timestamp, so you can see what came in and what was sent.</p>
+        <div class="entry" style="--i:3"><div class="meta"><time>12:36 PM</time><span class="who">Alert</span></div><p>Missed call, 12:34 PM. They replied: &ldquo;Water heater leaking.&rdquo; Tap to call back.</p></div>
+        <div class="entry" style="--i:4"><div class="meta"><time>12:41 PM</time><span class="who">You</span></div><p>Called back. Job booked for tomorrow, 8 AM.</p></div>
+        <p class="foot entry" style="--i:5">Every missed call is logged with its timestamp, so you can see what came in and what was sent.</p>
       </div>
     </div>
   </div>
@@ -102,8 +130,11 @@
 <!-- 08 Offer -->
 <section id="offer">
   <div class="wrap">
-    <p class="label">(Start here)</p>
-    <div class="sec-head"><h2>Start with a free missed-call audit.</h2></div>
+    <p class="label reveal">(Start here)</p>
+    <div class="sec-head reveal" style="--d:60ms"><h2>Start with a free missed-call audit.</h2></div>
+    <!-- EXPLAINER CLIP (add when the file exists): short muted loop, played only while visible.
+    <div class="media-band" data-video data-webm="/media/explainer.webm" data-mp4="/media/explainer.mp4"><img src="/media/explainer-poster.webp" alt="" width="1184" height="500"></div>
+    -->
     <div class="cards two">
       <div class="card fill">
         <h3>Free missed-call audit</h3>
@@ -121,24 +152,56 @@
 <!-- 13 Trust points -->
 <section class="bg-linen">
   <div class="wrap">
-    <div class="sec-head"><h2>Local, owner-run, and easy to leave.</h2></div>
+    <div class="sec-head reveal"><h2>Local, owner-run, and easy to leave.</h2></div>
+    <!-- Place tiles: gradient stand-ins until real photos of the area are added (swap each .ph background for an <img>). -->
+    <div class="places">
+      <figure class="place reveal" style="--d:0ms" tabindex="0"><div class="ph p1"></div><figcaption><b>Cold Spring, KY</b><span>Where we are based</span></figcaption></figure>
+      <figure class="place reveal" style="--d:100ms" tabindex="0"><div class="ph p2"></div><figcaption><b>Northern Kentucky</b><span>Boone, Kenton and Campbell counties</span></figcaption></figure>
+      <figure class="place reveal" style="--d:200ms" tabindex="0"><div class="ph p3"></div><figcaption><b>Cincinnati</b><span>Just across the river</span></figcaption></figure>
+    </div>
     <div class="cards three">
-      <div class="card"><h3>Based in Cold Spring, Kentucky</h3><p>A local company, not a call center.</p></div>
-      <div class="card"><h3>Month to month, cancel anytime</h3><p>No long contract and no lock-in.</p></div>
-      <div class="card"><h3>Tested before it goes live</h3><p>We run real test calls before your first customer does.</p></div>
+      <div class="card reveal" style="--d:0ms"><h3>Based in Cold Spring, Kentucky</h3><p>A local company, not a call center.</p></div>
+      <div class="card reveal" style="--d:100ms"><h3>Month to month, cancel anytime</h3><p>No long contract and no lock-in.</p></div>
+      <div class="card reveal" style="--d:200ms"><h3>Tested before it goes live</h3><p>We run real test calls before your first customer does.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 18 Closing CTA -->
+<!-- 18 Closing CTA: copy + example phone on the left, quick form on the right -->
 <section class="closing">
-  <div class="wrap">
-    <h2>Find out how many calls you miss.</h2>
-    <p class="lead">Two logged test calls, one-page result. Free.</p>
-    <div class="actions">
-      <a class="btn btn-primary btn-onDark" href="/audit">Get the free audit</a>
-      <a class="btn btn-ghost btn-onDark" href="tel:+18597773811">Call (859) 777-3811</a>
+  <div class="wrap closing-grid">
+    <div class="closing-copy">
+      <h2 class="reveal">Find out how many calls you miss.</h2>
+      <p class="lead reveal" style="--d:80ms">Two logged test calls, one-page result. Free.</p>
+      <div class="actions reveal" style="--d:160ms">
+        <a class="btn btn-ghost btn-onDark" href="tel:+18597773811">Call (859) 777-3811</a>
+      </div>
+      <div class="phone-wrap" aria-hidden="true">
+        <div class="phone demo">
+          <div class="screen">
+            <p class="ph-head">[Shop]</p>
+            <p class="ph-time">Example &middot; 12:35 PM</p>
+            <div class="bubble them entry" style="--i:0">Hi, you just called [Shop]. We&rsquo;re on a job and missed you. Need a repair or a quote? Reply here. Reply STOP to opt out.</div>
+            <div class="bubble me entry" style="--i:1">Water heater leaking.</div>
+            <div class="bubble them entry" style="--i:2">Got it. [Name] will call you back shortly.</div>
+          </div>
+        </div>
+      </div>
     </div>
+    <form class="quick reveal" style="--d:120ms" name="audit-quick" method="POST" action="/thanks" data-netlify="true" data-netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="audit-quick">
+      <p class="hp"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <p class="step">Get the free audit</p>
+      <div class="field"><label for="q-name">Your name</label><input id="q-name" type="text" name="contact-name" autocomplete="name" required></div>
+      <div class="field"><label for="q-shop">Shop name</label><input id="q-shop" type="text" name="business-name" autocomplete="organization" required></div>
+      <div class="field"><label for="q-phone">Phone (we test this line)</label><input id="q-phone" type="tel" name="phone" autocomplete="tel" required></div>
+      <label class="consent" for="q-consent">
+        <input type="checkbox" id="q-consent" name="sms-consent" value="yes">
+        <span>I agree to receive appointment and service text messages from Caltis Systems LLC at the phone number provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms of Service</a>.</span>
+      </label>
+      <button class="btn btn-primary" type="submit">Get the free audit</button>
+      <p class="fine">Prefer to pick a time? <a href="/audit">Open the booking page</a>.</p>
+    </form>
   </div>
 </section>
 
@@ -150,7 +213,7 @@
     <div class="cols">
       <div><a href="/" aria-label="Caltis Systems home"><img src="/img/caltis-lockup.svg" alt="Caltis Systems" width="148" height="24"></a></div>
       <div><h3>Caltis Systems LLC</h3><p>Cold Spring, KY 41076</p></div>
-      <div><h3>Contact</h3><p><a href="tel:+18597773811">(859) 777-3811</a><br><a href="mailto:nasar@caltisystems.com">nasar@caltisystems.com</a></p></div>
+      <div><h3>Contact</h3><p><a href="tel:+18597773811">(859) 777-3811</a><br><a href="mailto:hello@caltisystems.com">hello@caltisystems.com</a></p></div>
       <div><h3>Legal</h3><p><a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/sms-opt-in">SMS opt-in</a></p></div>
     </div>
     <p class="legal">&copy; 2026 CALTIS SYSTEMS LLC. All rights reserved.</p>
