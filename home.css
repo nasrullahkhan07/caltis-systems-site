@@ -478,7 +478,7 @@ section{padding:var(--section) 0}
 /* Hero headline: the last words retype */
 .type{white-space:nowrap}
 .caret{display:inline-block;width:3px;height:.82em;margin-left:4px;vertical-align:-0.04em;background:var(--signal);border-radius:2px;opacity:0}
-.typing-on .caret{opacity:1;animation:blink 1s steps(1) infinite}
+.typing-on .caret{opacity:1}
 @keyframes blink{50%{opacity:0}}
 @media (max-width:767px){.type{white-space:normal}}
 
@@ -590,3 +590,7 @@ section{padding:var(--section) 0}
 @media (min-width:768px){.doc-wrap{padding-top:96px}.doc h1{font-size:64px;line-height:68px}.doc form{padding:32px}}
 .type{display:block;white-space:nowrap}
 .problem.cine .problem-copy{top:190px}
+
+/* Headline types out once on load */
+.typed .ch{opacity:0;animation:chIn 1ms linear forwards;animation-delay:calc(var(--c) * 55ms + 300ms)}
+@keyframes chIn{to{opacity:1}}

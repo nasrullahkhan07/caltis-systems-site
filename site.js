@@ -167,10 +167,18 @@
   /* Hero headline: after a pause, the last words back up and retype, then return to the locked line. */
   var tw = document.querySelector('.type-txt'), h1 = document.querySelector('.hero h1');
   if (tw && !reduce) {
+    /* First load: the whole line types out once, letter by letter (no layout shift: letters are revealed, not inserted). */
+    var ci = 0;
+    [document.querySelector('.type-a'), tw].forEach(function (el) {
+      el.innerHTML = el.textContent.split('').map(function (ch) {
+        return '<span class="ch" style="--c:' + (ci++) + '">' + (ch === ' ' ? ' ' : ch.replace('&', '&amp;').replace('<', '&lt;')) + '</span>';
+      }).join('');
+    });
+    h1.classList.add('typed');
     var words = ['your business.', 'your shop.', 'your crew.', 'your hours.'], wi = 0;
     var wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
     var cyc = async function () {
-      await wait(3200);
+      await wait(ci * 55 + 300 + 4000);
       for (;;) {
         var cur = words[wi], next = words[(wi + 1) % words.length];
         h1.classList.add('typing-on');
