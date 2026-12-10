@@ -138,7 +138,7 @@
     addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); mb.focus(); } });
   }
 
-  /* Hero dial: ring turns with scroll and leans toward the pointer, then settles back to zero. */
+  /* Calibration dial (How it works): ring turns as it passes through the screen and leans toward the pointer, then settles. */
   var dial = document.querySelector('.dial');
   if (dial && !reduce) {
     var deg = dial.querySelector('.dial-deg'), txt = dial.querySelector('.dial-txt'), svg = dial.querySelector('.dial-svg');
@@ -147,19 +147,49 @@
       var a = lean + scrollA;
       svg.style.setProperty('--ring', a.toFixed(1) + 'deg');
       svg.style.setProperty('--tilt', (-a * 0.35).toFixed(1) + 'deg');
-      deg.textContent = (a >= 0 ? '+' : '') + a.toFixed(1) + '°';
+      deg.textContent = (a >= 0 ? '+' : '') + a.toFixed(1) + '\u00B0';
       var off = Math.abs(a) > 0.4;
       dial.classList.toggle('adjust', off); txt.textContent = off ? 'Adjusting' : 'Calibrated';
       clearTimeout(timer);
       if (off) timer = setTimeout(function () { lean = 0; scrollA = 0; paint(); }, 1200);
     };
-    addEventListener('scroll', function () { scrollA = Math.min(scrollY, 600) * 0.06; paint(); }, { passive: true });
+    addEventListener('scroll', function () {
+      var r = dial.getBoundingClientRect(), mid = (r.top + r.height / 2) / innerHeight - 0.5;
+      if (mid > -1 && mid < 1) { scrollA = mid * 40; paint(); }
+    }, { passive: true });
     dial.addEventListener('pointermove', function (e) {
       var r = dial.getBoundingClientRect();
       lean = ((e.clientX - r.left) / r.width - 0.5) * 24; paint();
     });
     dial.addEventListener('pointerleave', function () { lean = 0; paint(); });
   }
+
+  /* Hero headline: after a pause, the last words back up and retype, then return to the locked line. */
+  var tw = document.querySelector('.type-txt'), h1 = document.querySelector('.hero h1');
+  if (tw && !reduce) {
+    var words = ['your business.', 'your shop.', 'your crew.', 'your hours.'], wi = 0;
+    var wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+    var cyc = async function () {
+      await wait(3200);
+      for (;;) {
+        var cur = words[wi], next = words[(wi + 1) % words.length];
+        h1.classList.add('typing-on');
+        for (var n = cur.length; n > 5; n--) { tw.textContent = cur.slice(0, n - 1); await wait(45); }
+        await wait(250);
+        for (var m = 6; m <= next.length; m++) { tw.textContent = next.slice(0, m); await wait(85); }
+        wi = (wi + 1) % words.length;
+        await wait(wi === 0 ? 5200 : 1900);
+        if (wi === 0) h1.classList.remove('typing-on');
+        if (wi === 0) await wait(1800);
+      }
+    };
+    cyc();
+  }
+
+  /* Cinema mode: the film rides in the floating panel from hero to Problem. */
+  var floatEl = document.getElementById('float'), filmFig = document.querySelector('.film');
+  var cineOK = matchMedia('(min-width:1024px) and (prefers-reduced-motion: no-preference)').matches && window.CSS && CSS.supports('animation-timeline', 'view()');
+  if (floatEl && filmFig && cineOK) { floatEl.appendChild(filmFig); document.querySelector('.problem').classList.add('cine'); }
 
   /* Example: plays when in view, holds, fades, and plays again. Pauses off screen. */
   var demo = document.querySelector('#example .demo');
@@ -183,19 +213,28 @@
     }
   }
 
-  /* Story film: muted loop while on screen. Reduced motion or data saver: waits for a tap. */
+  /* Story film: muted loop while on screen. Sound button (or a tap on the film) turns sound on and starts it
+     from the beginning so the narration makes sense. Reduced motion or data saver: waits for a tap. */
   var fig = document.querySelector('.film'), film = document.getElementById('film');
   if (fig && film) {
-    var conn = navigator.connection || {}, auto = !reduce && !conn.saveData;
+    var conn = navigator.connection || {}, auto = !reduce && !conn.saveData, heard = false;
     var snd = fig.querySelector('.film-sound'), play = fig.querySelector('.film-play');
-    var sync = function () { fig.classList.toggle('paused', film.paused); };
-    film.addEventListener('play', sync); film.addEventListener('pause', sync); sync();
+    var sync = function () {
+      fig.classList.toggle('paused', film.paused);
+      snd.textContent = film.muted ? 'Sound on' : 'Sound off'; snd.setAttribute('aria-pressed', String(!film.muted));
+    };
+    film.addEventListener('play', sync); film.addEventListener('pause', sync); film.addEventListener('volumechange', sync); sync();
     var start = function () { film.preload = 'auto'; var p = film.play(); if (p && p.catch) p.catch(sync); };
+    var toggleSound = function () {
+      if (film.muted) {
+        film.muted = false; film.volume = 1;
+        if (!heard) { heard = true; film.currentTime = 0; }
+        start();
+      } else film.muted = true;
+    };
     play.addEventListener('click', start);
-    snd.addEventListener('click', function () {
-      film.muted = !film.muted; snd.textContent = film.muted ? 'Sound on' : 'Sound off';
-      snd.setAttribute('aria-pressed', String(!film.muted)); if (film.paused) start();
-    });
+    snd.addEventListener('click', toggleSound);
+    film.addEventListener('click', function () { if (film.paused) start(); else toggleSound(); });
     if (auto && 'IntersectionObserver' in window) {
       new IntersectionObserver(function (en) { if (en[0].isIntersecting) start(); else film.pause(); }, { threshold: 0.35 }).observe(film);
     }
@@ -211,11 +250,11 @@
     var say = function (cls, text) { var b = document.createElement('div'); b.className = 'bubble ' + cls; b.textContent = text; chat.appendChild(b); };
     var reset = function () {
       T.forEach(clearTimeout); T = [];
-      [].slice.call(chat.querySelectorAll('.bubble')).forEach(function (b) { b.remove(); });
+      [].slice.call(chat.querySelectorAll('.bubble,.delivered')).forEach(function (b) { b.remove(); });
       chips.hidden = true; typing.classList.remove('on'); toast.classList.remove('on');
     };
     var answer = function (r) {
-      chips.hidden = true; say('caller', r);
+      chips.hidden = true; say('caller', r); var d = document.createElement('p'); d.className = 'delivered'; d.textContent = 'Delivered'; chat.appendChild(d);
       later(function () { toastTxt.textContent = 'Missed caller replied: “' + r + '”'; toast.classList.add('on'); }, 600);
       later(function () { toast.classList.remove('on'); typing.classList.add('on'); }, 2900);
       later(function () { typing.classList.remove('on'); say('shop', 'Got it. We will call you back shortly.'); }, 4000);

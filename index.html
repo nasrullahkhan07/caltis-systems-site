@@ -37,7 +37,6 @@
       <a href="/contact">Contact</a>
     </nav>
     <div class="nav-mob">
-      <a class="call" href="tel:+18597773811">Call</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="menu-txt">Menu</span></button>
     </div>
     <a class="btn btn-primary" href="/audit">Get the free audit</a>
@@ -55,21 +54,63 @@
 
 <main id="main">
 
-<!-- 01 Hero: the D8 dial, built in code. It calibrates on load, follows the pointer a little, turns with scroll, and settles. Static on reduced motion. -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="copy">
-      <p class="label eyebrow rise" style="--d:0ms">(HVAC + plumbing &middot; Northern Kentucky and Cincinnati)</p>
-      <h1 class="rise" style="--d:80ms">Technology that fits your business.</h1>
-      <hr class="rule rise" style="--d:160ms">
-      <p class="lead rise" style="--d:240ms">We set up and run missed-call text-back for HVAC and plumbing shops. Calls ring your shop as usual. We step in only when nobody picks up.</p>
-      <div class="actions rise" style="--d:320ms">
-        <a class="btn btn-primary" href="/audit">Get the free audit</a>
-        <a class="btn btn-ghost" href="tel:+18597773811">Call (859) 777-3811</a>
+<!-- 01 Hero + 03 Problem share one scroll story (desktop, motion allowed, scroll-driven CSS):
+     the story film starts beside the hero copy, expands to full width, then shrinks and parks on the
+     left of the Problem section. Phones, reduced motion and older browsers get the film inside Problem. -->
+<div class="story">
+  <div class="rail">
+    <div class="rail-in"><div class="float" id="float"></div></div>
+  </div>
+
+  <!-- 01 Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="copy">
+        <p class="label eyebrow rise" style="--d:0ms">(HVAC + plumbing &middot; Northern Kentucky and Cincinnati)</p>
+        <h1 class="rise" style="--d:80ms" aria-label="Technology that fits your business."><span aria-hidden="true">Technology that fits <span class="type"><span class="type-txt">your business.</span><i class="caret"></i></span></span></h1>
+        <hr class="rule rise" style="--d:160ms">
+        <p class="lead rise" style="--d:240ms">We set up and run missed-call text-back for HVAC and plumbing shops. Calls ring your shop as usual. We step in only when nobody picks up.</p>
+        <div class="actions rise" style="--d:320ms">
+          <a class="btn btn-primary" href="/audit">Get the free audit</a>
+          <a class="btn btn-ghost" href="tel:+18597773811">Call (859) 777-3811</a>
+        </div>
+        <p class="note rise" style="--d:400ms">Free. Two logged test calls, one-page result.</p>
       </div>
-      <p class="note rise" style="--d:400ms">Free. Two logged test calls, one-page result.</p>
+      <div class="hero-spacer" aria-hidden="true"></div>
     </div>
-    <div class="dial" aria-hidden="true">
+  </section>
+
+  <div class="cinema" aria-hidden="true"></div>
+
+  <!-- 03 Problem -->
+  <section class="bg-linen problem" id="problem">
+    <div class="wrap problem-grid">
+      <div class="problem-copy">
+        <p class="label reveal">(The problem)</p>
+        <h2 class="reveal" style="--d:60ms">A missed call is a job that goes to the next shop.</h2>
+        <p class="lead reveal" style="--d:120ms">You&rsquo;re on a roof, under a sink, or off for the night. The caller doesn&rsquo;t wait.</p>
+      </div>
+      <div class="film-home">
+    <figure class="film">
+      <video id="film" poster="/media/caltis-story-poster.jpg" muted loop playsinline preload="none" aria-label="Story film: a plumber misses a call under a sink, then the caller gets a text back">
+        <source src="/media/caltis-story-film.webm" type="video/webm">
+        <source src="/media/caltis-story-film.mp4" type="video/mp4">
+      </video>
+      <button class="film-play" type="button" aria-label="Play the story film"><span></span></button>
+      <button class="film-sound" type="button" aria-pressed="false">Sound on</button>
+      <figcaption class="label">(Story film &middot; 42 s &middot; example, not a real customer)</figcaption>
+    </figure>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 05 How it works -->
+<section id="how">
+  <div class="wrap">
+    <p class="label">(How it works)</p>
+    <div class="how-head"><div class="sec-head"><h2>Set up once. Works every day.</h2></div>
+    <div class="dial dial-sm" aria-hidden="true">
       <svg class="dial-svg" viewBox="-250 -250 500 500">
         <circle class="dial-face" r="240"/>
         <g class="ring"><g class="ticks"><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(0)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(6)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(12)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(18)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(24)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(30)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(36)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(42)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(48)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(54)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(60)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(66)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(72)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(78)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(84)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(90)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(96)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(102)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(108)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(114)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(120)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(126)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(132)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(138)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(144)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(150)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(156)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(162)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(168)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(174)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(180)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(186)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(192)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(198)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(204)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(210)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(216)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(222)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(228)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(234)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(240)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(246)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(252)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(258)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(264)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(270)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(276)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(282)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(288)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(294)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(300)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(306)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(312)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(318)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(324)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(330)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(336)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(342)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(348)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(354)"/></g></g>
@@ -79,34 +120,7 @@
       </svg>
       <p class="dial-read"><span class="dot"></span><span class="dial-txt">Calibrated</span><span class="dial-deg">0.0&deg;</span></p>
     </div>
-  </div>
-</section>
-
-<!-- 03 Problem + story film (42 s). Muted loop while on screen; sound button; no autoplay on reduced motion or data saver. -->
-<section class="bg-linen problem" id="problem">
-  <div class="wrap problem-grid">
-    <div class="problem-copy">
-      <p class="label reveal">(The problem)</p>
-      <h2 class="reveal" style="--d:60ms">A missed call is a job that goes to the next shop.</h2>
-      <p class="lead reveal" style="--d:120ms">You&rsquo;re on a roof, under a sink, or off for the night. The caller doesn&rsquo;t wait.</p>
-    </div>
-    <figure class="film reveal" style="--d:120ms">
-      <video id="film" poster="/media/caltis-story-poster.jpg" muted loop playsinline preload="none" aria-label="Story film: a plumber misses a call under a sink, then the caller gets a text back">
-        <source src="/media/caltis-story-film.webm" type="video/webm">
-        <source src="/media/caltis-story-film.mp4" type="video/mp4">
-      </video>
-      <button class="film-play" type="button" aria-label="Play the story film"><span></span></button>
-      <button class="film-sound" type="button" aria-pressed="false">Sound on</button>
-      <figcaption class="label">(Story film &middot; 42 s &middot; an example, not a real customer)</figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- 05 How it works -->
-<section id="how">
-  <div class="wrap">
-    <p class="label">(How it works)</p>
-    <div class="sec-head"><h2>Set up once. Works every day.</h2></div>
+</div>
     <div class="cards three">
       <!-- VIDEO-READY: each .card-media can swap its scene for a small looping clip (see /media notes in the PR). -->
       <div class="card reveal" data-anim style="--d:0ms">
@@ -217,19 +231,24 @@
       </div>
       <div class="phone-wrap">
         <div class="phone" id="phone" role="group" aria-label="Example text-back. Tap a reply to see what happens.">
+          <span class="island" aria-hidden="true"></span>
           <div class="screen">
-            <div class="ph-bar"><span class="ph-av">S</span><div><p class="ph-head">[Your shop]</p><p class="ph-time">Example &middot; text-back</p></div></div>
-            <div class="toast" aria-live="polite"><b>Alert to you</b><span class="toast-txt">New reply from a missed call</span></div>
+            <div class="status" aria-hidden="true"><span>12:35</span><span class="ic"><svg viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="6" rx="1"/><rect x="10" y="2.5" width="3" height="8.5" rx="1"/><rect x="15" y="0" width="3" height="11" rx="1"/></svg><svg viewBox="0 0 16 11"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.3-1.4A10.3 10.3 0 0 0 8 .3 10.3 10.3 0 0 0 .7 3.2L2 4.6a8.5 8.5 0 0 1 6-2.4zm0 3.7c1.3 0 2.5.5 3.4 1.3l1.3-1.4A6.6 6.6 0 0 0 8 4a6.6 6.6 0 0 0-4.7 1.8l1.3 1.4c.9-.8 2.1-1.3 3.4-1.3zM8 8a1.6 1.6 0 1 0 0 3.2A1.6 1.6 0 0 0 8 8z"/></svg><svg viewBox="0 0 27 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" opacity=".4"/><rect x="2.2" y="2.2" width="16" height="7.6" rx="1.8"/><path d="M24.5 4v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" opacity=".5"/></svg></span></div>
+            <div class="toast" aria-live="polite"><span class="app" aria-hidden="true"><svg viewBox="0 0 61 61"><g fill="#fff"><path style="--k:3" d="M33.5335 60.9933L27.5259 60.9993L29.2633 43.1801L31.7608 43.1777L33.5335 60.9933Z"/><path style="--k:4" d="M28.437 43.0719L25.5378 60.7405L19.7334 59.1914L26.0238 42.4277L28.437 43.0719Z"/><path style="--k:2" d="M41.3223 59.1705L35.5212 60.731L32.5874 43.0711L34.9996 42.4219L41.3223 59.1705Z"/><path style="--k:5" d="M25.254 42.1074L17.8798 58.4254L12.6743 55.4269L23.0903 40.8613L25.254 42.1074Z"/><path style="--k:1" d="M48.3742 55.3925L43.1747 58.4013L35.7705 42.1026L37.9329 40.8516L48.3742 55.3925Z"/><path style="--k:6" d="M22.4296 40.3532L11.0823 54.2083L6.83008 49.9644L20.6625 38.5898L22.4296 40.3532Z"/><path style="--k:0" d="M54.2076 49.9168L49.9637 54.169L38.5938 40.3426L40.3584 38.5742L54.2076 49.9168Z"/><path style="--k:7" d="M20.1565 37.9283L5.6079 48.3753L2.59912 43.1754L18.9061 35.7676L20.1565 37.9283Z"/><path style="--k:8" d="M18.5883 34.9962L1.83005 41.3225L0.269531 35.5211L17.9398 32.5859L18.5883 34.9962Z"/><path style="--k:9" d="M17.8295 29.2654L17.8318 31.7612L0.00566192 33.5346L0 27.5273L17.8295 29.2654Z"/><path style="--k:10" d="M18.5819 26.0287L17.9384 28.4396L0.259766 25.5388L1.80863 19.7344L18.5819 26.0287Z"/><path style="--k:11" d="M20.1459 23.0951L18.9005 25.2576L2.57422 17.8793L5.57268 12.6738L20.1459 23.0951Z"/><path style="--k:12" d="M22.4155 20.6682L20.6528 22.4342L6.79199 11.0819L11.0359 6.83008L22.4155 20.6682Z"/><path style="--k:18" d="M54.1692 11.0365L40.3364 22.4115L38.5693 20.6477L49.917 6.79297L54.1692 11.0365Z"/><path style="--k:13" d="M25.2352 18.9112L23.0758 20.161L12.6255 5.60839L17.8253 2.59961L25.2352 18.9112Z"/><path style="--k:17" d="M48.325 5.57268L37.9067 20.1416L35.7437 18.8955L43.1195 2.57422L48.325 5.57268Z"/><path style="--k:14" d="M28.4136 17.9425L26.0041 18.5907L19.6768 1.83005L25.4781 0.269531L28.4136 17.9425Z"/><path style="--k:16" d="M41.2664 1.80896L34.9731 18.5793L32.5615 17.9357L35.4621 0.259766L41.2664 1.80896Z"/><path style="--k:15" d="M31.7352 17.8295L29.2397 17.8318L27.4663 0.00599737L33.4735 0L31.7352 17.8295Z"/></g></svg></span><div><b>Caltis &middot; alert to you</b><span class="toast-txt">New reply from a missed call</span></div></div>
+            <div class="ph-bar"><span class="ph-av" aria-hidden="true">S</span><p class="ph-head">[Your shop] &rsaquo;</p></div>
             <div class="chat" aria-live="polite">
-              <p class="sys missed">Missed call &middot; 12:34 PM</p>
+              <p class="when">Today 12:34 PM</p>
+              <p class="sys missed">Missed call to [Your shop]</p>
             </div>
             <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
             <div class="chips" hidden>
-              <p class="label">Tap a reply</p>
+              <p class="label">Tap to reply</p>
               <button type="button" data-r="Water heater leaking.">Water heater leaking</button>
               <button type="button" data-r="No heat since last night.">No heat</button>
               <button type="button" data-r="Need a quote for a new unit.">Need a quote</button>
             </div>
+            <div class="inputbar" aria-hidden="true"><span>Text Message</span><i></i></div>
+            <div class="homebar" aria-hidden="true"></div>
           </div>
         </div>
       </div>
