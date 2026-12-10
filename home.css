@@ -211,9 +211,9 @@ section{padding:var(--section) 0}
 
 /* optional media bands (explainer clip) */
 .media-band{position:relative;border-radius:28px;overflow:hidden;background:var(--linen);aspect-ratio:21/9;margin-bottom:24px}
-.media-band img,.media-band video,.float video,.float img{width:100%;height:100%;object-fit:cover}
-.media-band video,.float video{position:absolute;inset:0;opacity:0;transition:opacity 400ms var(--std)}
-.media-band video.on,.float video.on{opacity:1}
+.media-band img,.media-band video{width:100%;height:100%;object-fit:cover}
+.media-band video{position:absolute;inset:0;opacity:0;transition:opacity 400ms var(--std)}
+.media-band video.on{opacity:1}
 
 /* place tiles */
 .places{display:grid;gap:16px;margin-bottom:16px}
@@ -594,3 +594,10 @@ section{padding:var(--section) 0}
 /* Headline types out once on load */
 .typed .ch{opacity:0;animation:chIn 1ms linear forwards;animation-delay:calc(var(--c) * 55ms + 300ms)}
 @keyframes chIn{to{opacity:1}}
+
+/* How it works: dial centred on top, heading centred below */
+#how>.wrap>.label{text-align:center}
+.how-head{flex-direction:column-reverse;align-items:center;text-align:center;gap:8px}
+.how-head .sec-head{margin-left:auto;margin-right:auto}
+.dial-sm{flex:none;max-width:240px;width:240px;margin:0 auto}
+@media (max-width:767px){.dial-sm{max-width:200px;width:200px}}
