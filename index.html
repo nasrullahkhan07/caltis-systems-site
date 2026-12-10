@@ -1,175 +1,294 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caltis Systems | Northern Kentucky HVAC & Plumbing Lead Rescue</title>
-    <style>
-        :root {
-            --bg: #0f172a;
-            --card-bg: #1e293b;
-            --text: #f8fafc;
-            --text-muted: #94a3b8;
-            --accent: #3b82f6;
-            --border: #334155;
-        }
-        body {
-            font-family: system-ui, -apple-system, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.5;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-            color: var(--text);
-        }
-        p.subtitle {
-            font-size: 1.25rem;
-            color: var(--text-muted);
-        }
-        .card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 30px;
-            margin-bottom: 30px;
-        }
-        h2 {
-            margin-top: 0;
-            color: var(--accent);
-        }
-        ul {
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 10px;
-        }
-        .price-box {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: var(--text);
-            background: rgba(59, 130, 246, 0.1);
-            border-left: 4px solid var(--accent);
-            padding: 15px;
-            margin: 20px 0;
-        }
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-        input, select, textarea {
-            padding: 12px;
-            border-radius: 4px;
-            border: 1px solid var(--border);
-            background: var(--bg);
-            color: var(--text);
-            font-size: 1rem;
-        }
-        .consent {
-            display: flex;
-            gap: 10px;
-            align-items: flex-start;
-            font-size: .875rem;
-            color: var(--text-muted);
-        }
-        .consent input {
-            margin-top: 4px;
-            flex: none;
-            width: 18px;
-            height: 18px;
-        }
-        .consent a {
-            color: var(--accent);
-        }
-        button {
-            background-color: var(--accent);
-            color: white;
-            border: none;
-            padding: 14px;
-            font-size: 1rem;
-            font-weight: bold;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-        button:hover {
-            opacity: 0.9;
-        }
-        footer {
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.875rem;
-            margin-top: 50px;
-        }
-        footer a {
-            color: var(--text-muted);
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caltis Systems | Technology that fits your business</title>
+<meta name="description" content="Caltis sets up and runs missed-call text-back for HVAC and plumbing shops in Northern Kentucky and Cincinnati. Start with a free missed-call audit.">
+<link rel="canonical" href="https://caltisystems.com/">
+<meta property="og:title" content="Caltis Systems | Technology that fits your business">
+<meta property="og:description" content="Missed-call text-back for HVAC and plumbing shops in Northern Kentucky and Cincinnati. Start with a free missed-call audit.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://caltisystems.com/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/home.css">
+<script>try{if(!sessionStorage.getItem('caltis-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')}catch(e){}</script>
+<script src="/site.js" defer></script>
 </head>
-<body>
-    <div class="container">
-        <header>
-            <h1>Caltis Systems</h1>
-            <p class="subtitle">Stop losing HVAC and plumbing jobs to voicemail in Northern Kentucky.</p>
-        </header>
+<body class="has-sticky">
+<a class="skip" href="#main">Skip to content</a>
 
-        <div class="card">
-            <h2>The Problem</h2>
-            <p>When local homeowners have an emergency pipe leak or HVAC failure, they call down the list of Google results. If you're on a job, at lunch, or after hours, their call goes to voicemail. They hang up and call your competitor.</p>
-            <p class="price-box">Every missed call is a $300–$1,500 repair job walking away.</p>
-        </div>
+<!-- Intro: first visit per tab session. The mark builds in 3D, settles, then glides into the navbar logo. Skipped on reduced motion. -->
+<div id="intro" aria-hidden="true"><div class="intro-mark"><svg viewBox="0 0 61 61"><g class="rays" fill="#FF6A00"><path style="--k:3" d="M33.5335 60.9933L27.5259 60.9993L29.2633 43.1801L31.7608 43.1777L33.5335 60.9933Z"/><path style="--k:4" d="M28.437 43.0719L25.5378 60.7405L19.7334 59.1914L26.0238 42.4277L28.437 43.0719Z"/><path style="--k:2" d="M41.3223 59.1705L35.5212 60.731L32.5874 43.0711L34.9996 42.4219L41.3223 59.1705Z"/><path style="--k:5" d="M25.254 42.1074L17.8798 58.4254L12.6743 55.4269L23.0903 40.8613L25.254 42.1074Z"/><path style="--k:1" d="M48.3742 55.3925L43.1747 58.4013L35.7705 42.1026L37.9329 40.8516L48.3742 55.3925Z"/><path style="--k:6" d="M22.4296 40.3532L11.0823 54.2083L6.83008 49.9644L20.6625 38.5898L22.4296 40.3532Z"/><path style="--k:0" d="M54.2076 49.9168L49.9637 54.169L38.5938 40.3426L40.3584 38.5742L54.2076 49.9168Z"/><path style="--k:7" d="M20.1565 37.9283L5.6079 48.3753L2.59912 43.1754L18.9061 35.7676L20.1565 37.9283Z"/><path style="--k:8" d="M18.5883 34.9962L1.83005 41.3225L0.269531 35.5211L17.9398 32.5859L18.5883 34.9962Z"/><path style="--k:9" d="M17.8295 29.2654L17.8318 31.7612L0.00566192 33.5346L0 27.5273L17.8295 29.2654Z"/><path style="--k:10" d="M18.5819 26.0287L17.9384 28.4396L0.259766 25.5388L1.80863 19.7344L18.5819 26.0287Z"/><path style="--k:11" d="M20.1459 23.0951L18.9005 25.2576L2.57422 17.8793L5.57268 12.6738L20.1459 23.0951Z"/><path style="--k:12" d="M22.4155 20.6682L20.6528 22.4342L6.79199 11.0819L11.0359 6.83008L22.4155 20.6682Z"/><path style="--k:18" d="M54.1692 11.0365L40.3364 22.4115L38.5693 20.6477L49.917 6.79297L54.1692 11.0365Z"/><path style="--k:13" d="M25.2352 18.9112L23.0758 20.161L12.6255 5.60839L17.8253 2.59961L25.2352 18.9112Z"/><path style="--k:17" d="M48.325 5.57268L37.9067 20.1416L35.7437 18.8955L43.1195 2.57422L48.325 5.57268Z"/><path style="--k:14" d="M28.4136 17.9425L26.0041 18.5907L19.6768 1.83005L25.4781 0.269531L28.4136 17.9425Z"/><path style="--k:16" d="M41.2664 1.80896L34.9731 18.5793L32.5615 17.9357L35.4621 0.259766L41.2664 1.80896Z"/><path style="--k:15" d="M31.7352 17.8295L29.2397 17.8318L27.4663 0.00599737L33.4735 0L31.7352 17.8295Z"/></g></svg></div><p class="intro-word">Caltis Systems</p></div>
 
-        <div class="card">
-            <h2>The Solution: Lead Rescue</h2>
-            <ul>
-                <li><strong>Instant Missed-Call Text-Back:</strong> When a call misses your shop line, our system instantly texts the homeowner within 60 seconds ("Hey, saw you missed us! Need a service call or estimate?").</li>
-                <li><strong>Speed-to-Lead:</strong> Captures the prospect while they are still looking at your Google profile.</li>
-                <li><strong>Owner Alert:</strong> Sends an instant notification straight to your phone so you can lock in the booking.</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h2>Simple, Transparent Pricing</h2>
-            <ul>
-                <li><strong>Front Door — Missed-Call Audit ($99):</strong> A one-page audit of your exact phone line with two logged test calls and estimated lost revenue. Fully credited toward setup if you upgrade.</li>
-                <li><strong>Lead Rescue Install ($497 setup + $197/mo):</strong> Fully installed, A2P registered, and tested on your business line.</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h2>Request Your $99 Missed-Call Audit</h2>
-            <p>We will call your shop twice (during lunch and after hours), record the results, and send you the audit report.</p>
-            <form name="audit-request" method="POST" data-netlify="true">
-                <input type="hidden" name="form-name" value="audit-request">
-                <input type="text" name="business-name" placeholder="Shop / Business Name" required>
-                <input type="text" name="contact-name" placeholder="Owner Name" required>
-                <input type="tel" name="phone" placeholder="Business Phone Number" required>
-                <input type="text" name="city" placeholder="City (Boone, Kenton, or Campbell County)" required>
-                <label class="consent" for="sms-consent">
-                    <input type="checkbox" id="sms-consent" name="sms-consent" value="yes">
-                    <span>I agree to receive appointment and service text messages from Caltis Systems LLC at the phone number provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms of Service</a>.</span>
-                </label>
-                <button type="submit">Get My Audit ($99)</button>
-            </form>
-        </div>
-
-        <footer>
-            <p><a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a> &middot; <a href="/sms-opt-in">SMS Terms</a></p>
-            <p>CALTIS SYSTEMS LLC &middot; Cold Spring, KY 41076 &middot; <a href="mailto:nasar@caltisystems.com">nasar@caltisystems.com</a> &middot; <a href="tel:+18597773811">(859) 777-3811</a></p>
-            <p>&copy; 2026 CALTIS SYSTEMS LLC. All rights reserved.</p>
-        </footer>
+<!-- 00 Nav -->
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Caltis Systems home"><span class="logo-clip"><svg class="mark" viewBox="0 0 370.44 61" width="182" height="30" role="img" aria-label="Caltis Systems"><g class="rays" fill="#FF6A00"><path style="--k:3" d="M33.5335 60.9933L27.5259 60.9993L29.2633 43.1801L31.7608 43.1777L33.5335 60.9933Z"/><path style="--k:4" d="M28.437 43.0719L25.5378 60.7405L19.7334 59.1914L26.0238 42.4277L28.437 43.0719Z"/><path style="--k:2" d="M41.3223 59.1705L35.5212 60.731L32.5874 43.0711L34.9996 42.4219L41.3223 59.1705Z"/><path style="--k:5" d="M25.254 42.1074L17.8798 58.4254L12.6743 55.4269L23.0903 40.8613L25.254 42.1074Z"/><path style="--k:1" d="M48.3742 55.3925L43.1747 58.4013L35.7705 42.1026L37.9329 40.8516L48.3742 55.3925Z"/><path style="--k:6" d="M22.4296 40.3532L11.0823 54.2083L6.83008 49.9644L20.6625 38.5898L22.4296 40.3532Z"/><path style="--k:0" d="M54.2076 49.9168L49.9637 54.169L38.5938 40.3426L40.3584 38.5742L54.2076 49.9168Z"/><path style="--k:7" d="M20.1565 37.9283L5.6079 48.3753L2.59912 43.1754L18.9061 35.7676L20.1565 37.9283Z"/><path style="--k:8" d="M18.5883 34.9962L1.83005 41.3225L0.269531 35.5211L17.9398 32.5859L18.5883 34.9962Z"/><path style="--k:9" d="M17.8295 29.2654L17.8318 31.7612L0.00566192 33.5346L0 27.5273L17.8295 29.2654Z"/><path style="--k:10" d="M18.5819 26.0287L17.9384 28.4396L0.259766 25.5388L1.80863 19.7344L18.5819 26.0287Z"/><path style="--k:11" d="M20.1459 23.0951L18.9005 25.2576L2.57422 17.8793L5.57268 12.6738L20.1459 23.0951Z"/><path style="--k:12" d="M22.4155 20.6682L20.6528 22.4342L6.79199 11.0819L11.0359 6.83008L22.4155 20.6682Z"/><path style="--k:18" d="M54.1692 11.0365L40.3364 22.4115L38.5693 20.6477L49.917 6.79297L54.1692 11.0365Z"/><path style="--k:13" d="M25.2352 18.9112L23.0758 20.161L12.6255 5.60839L17.8253 2.59961L25.2352 18.9112Z"/><path style="--k:17" d="M48.325 5.57268L37.9067 20.1416L35.7437 18.8955L43.1195 2.57422L48.325 5.57268Z"/><path style="--k:14" d="M28.4136 17.9425L26.0041 18.5907L19.6768 1.83005L25.4781 0.269531L28.4136 17.9425Z"/><path style="--k:16" d="M41.2664 1.80896L34.9731 18.5793L32.5615 17.9357L35.4621 0.259766L41.2664 1.80896Z"/><path style="--k:15" d="M31.7352 17.8295L29.2397 17.8318L27.4663 0.00599737L33.4735 0L31.7352 17.8295Z"/></g><g transform="translate(79.83 13.9)" fill="currentColor"><path class="w-caltis" d="M26.6858 11.6803H21.1576C21.0003 10.7733 20.7088 9.96999 20.2855 9.27029C19.8599 8.56065 19.3326 7.95925 18.7034 7.46657C18.0719 6.97365 17.3526 6.60402 16.5453 6.35768C15.745 6.10139 14.8822 5.97325 13.957 5.97325C12.3101 5.97325 10.8529 6.38706 9.5807 7.21514C8.30851 8.03327 7.3139 9.23583 6.59453 10.8228C5.87517 12.3999 5.51435 14.3269 5.51435 16.6036C5.51435 18.9202 5.87517 20.8717 6.59453 22.4587C7.32315 24.0357 8.31777 25.2283 9.5807 26.0368C10.8529 26.835 12.3055 27.2342 13.9431 27.2342C14.8499 27.2342 15.6964 27.116 16.4852 26.8794C17.2832 26.6331 17.9979 26.2732 18.6294 25.8001C19.2701 25.3271 19.8067 24.7454 20.2416 24.0554C20.6834 23.3654 20.9887 22.5769 21.1576 21.6898L26.6858 21.7194C26.4799 23.1586 26.0312 24.509 25.3419 25.7705C24.6619 27.0323 23.769 28.146 22.6657 29.112C21.5624 30.0682 20.2694 30.8172 18.7913 31.3593C17.3133 31.8916 15.671 32.1578 13.8691 32.1578C11.2068 32.1578 8.83127 31.5416 6.74258 30.3097C4.65157 29.0775 3.00698 27.2983 1.80419 24.972C0.601393 22.646 0 19.8565 0 16.6036C0 13.341 0.606029 10.5517 1.81807 8.2352C3.03012 5.90919 4.68164 4.12997 6.77034 2.8978C8.86135 1.66564 11.2253 1.04967 13.8691 1.04967C15.553 1.04967 17.1213 1.2863 18.5693 1.75932C20.0196 2.23257 21.3102 2.92742 22.4436 3.84409C23.577 4.75104 24.5092 5.86477 25.2378 7.18553C25.978 8.49658 26.4591 9.99474 26.6858 11.6803ZM37.5919 32.2022C36.1532 32.2022 34.8578 31.9459 33.7036 31.4334C32.561 30.9108 31.6542 30.142 30.9835 29.1268C30.3219 28.1116 29.9935 26.8597 29.9935 25.3713C29.9935 24.0901 30.2294 23.0305 30.7013 22.1924C31.1755 21.3547 31.8208 20.6846 32.6396 20.1817C33.4584 19.6791 34.379 19.2995 35.4037 19.0432C36.44 18.7772 37.5086 18.585 38.6119 18.4666C39.942 18.3287 41.0222 18.2054 41.8502 18.0969C42.6783 17.9787 43.2797 17.8013 43.6544 17.5647C44.0384 17.3184 44.2304 16.9388 44.2304 16.4262V16.3376C44.2304 15.2239 43.8996 14.3613 43.2404 13.7502C42.5788 13.1391 41.6282 12.8336 40.3861 12.8336C39.0746 12.8336 38.036 13.1195 37.2681 13.691C36.5071 14.2628 35.9959 14.938 35.7299 15.7166L30.7313 15.0069C31.1269 13.6269 31.7768 12.4737 32.6836 11.5473C33.5903 10.6107 34.6982 9.91102 36.0098 9.44771C37.3213 8.97446 38.7692 8.73806 40.356 8.73806C41.4501 8.73806 42.5395 8.8662 43.6244 9.12249C44.7092 9.37877 45.6992 9.80253 46.5966 10.394C47.4941 10.9755 48.2135 11.7689 48.7547 12.7744C49.3075 13.7798 49.5828 15.0365 49.5828 16.5446V31.7438H44.4385V28.6241H44.2604C43.9343 29.2549 43.4763 29.8464 42.8865 30.3983C42.3036 30.9404 41.5703 31.379 40.6821 31.7142C39.8055 32.0394 38.7762 32.2022 37.5919 32.2022ZM38.982 28.2693C40.0553 28.2693 40.9874 28.0572 41.7762 27.6335C42.565 27.1998 43.171 26.6282 43.5943 25.9183C44.0291 25.2087 44.2466 24.435 44.2466 23.5972V20.921C44.0777 21.059 43.7932 21.1872 43.3884 21.3054C42.9929 21.4238 42.5511 21.5272 42.0584 21.6158C41.5634 21.7046 41.0777 21.7835 40.5942 21.8524C40.1108 21.9216 39.6921 21.9806 39.3359 22.0298C38.5379 22.1383 37.8232 22.3157 37.194 22.5621C36.5626 22.8086 36.0653 23.1535 35.6998 23.5972C35.3343 24.0309 35.1516 24.5927 35.1516 25.2827C35.1516 26.2683 35.5124 27.0124 36.2318 27.5153C36.9512 28.0179 37.8671 28.2693 38.982 28.2693ZM59.9014 1.46371V31.7438H54.549V1.46371H59.9014ZM76.3287 9.03367V13.1736H63.2738V9.03367H76.3287ZM66.4959 3.59265H71.8483V24.9131C71.8483 25.6327 71.9571 26.1846 72.1745 26.569C72.4012 26.9435 72.6972 27.1998 73.0604 27.3379C73.4258 27.4757 73.8306 27.5449 74.2724 27.5449C74.6078 27.5449 74.9131 27.5201 75.1907 27.4708C75.4752 27.4216 75.6926 27.3772 75.8407 27.3379L76.7428 31.5219C76.4559 31.6205 76.0465 31.729 75.5145 31.8472C74.9918 31.9656 74.3511 32.0345 73.5924 32.0542C72.2531 32.0937 71.0457 31.8916 69.9701 31.4482C68.8969 30.9946 68.0433 30.2949 67.4119 29.3486C66.792 28.4023 66.4867 27.2194 66.4959 25.8001V3.59265ZM80.3882 31.7438V9.03367H85.7406V31.7438H80.3882ZM83.0783 5.81064C82.2317 5.81064 81.503 5.52961 80.8901 4.96777C80.2794 4.39598 79.9741 3.71108 79.9741 2.91261C79.9741 2.10443 80.2794 1.4193 80.8901 0.857454C81.503 0.285896 82.2317 0 83.0783 0C83.9364 0 84.665 0.285896 85.2664 0.857454C85.8794 1.4193 86.1847 2.10443 86.1847 2.91261C86.1847 3.71108 85.8794 4.39598 85.2664 4.96777C84.665 5.52961 83.9364 5.81064 83.0783 5.81064ZM108.776 15.0365L103.898 15.5688C103.759 15.0758 103.519 14.6128 103.174 14.1788C102.839 13.7454 102.385 13.3954 101.814 13.1292C101.243 12.8632 100.542 12.7299 99.7138 12.7299C98.6012 12.7299 97.6644 12.9714 96.9057 13.4544C96.1563 13.9374 95.7862 14.5633 95.7954 15.3321C95.7862 15.9925 96.0268 16.5298 96.5194 16.9439C97.0237 17.3577 97.8518 17.6979 99.0037 17.9639L102.878 18.792C105.027 19.2553 106.623 19.9895 107.668 20.995C108.723 22.0002 109.255 23.3161 109.264 24.9427C109.255 26.3719 108.837 27.6335 108.008 28.7275C107.19 29.8119 106.052 30.6594 104.592 31.2708C103.135 31.8819 101.458 32.1874 99.5658 32.1874C96.7854 32.1874 94.5487 31.6057 92.8533 30.4427C91.1578 29.2697 90.147 27.6383 89.8232 25.5487L95.0414 25.0461C95.2773 26.0712 95.7816 26.8449 96.5495 27.3675C97.3198 27.8898 98.319 28.1509 99.5519 28.1509C100.822 28.1509 101.842 27.8898 102.612 27.3675C103.392 26.8449 103.78 26.1994 103.78 25.4305C103.78 24.7798 103.528 24.2427 103.026 23.819C102.533 23.395 101.763 23.0698 100.72 22.8431L96.8456 22.0298C94.6667 21.5765 93.0545 20.8125 92.0113 19.7383C90.9658 18.6539 90.4477 17.2839 90.4592 15.628C90.4477 14.2283 90.827 13.0158 91.5973 11.9907C92.3745 10.9558 93.4546 10.1574 94.8355 9.59551C96.2257 9.02396 97.8263 8.73806 99.6398 8.73806C102.302 8.73806 104.395 9.30476 105.924 10.4384C107.46 11.5718 108.413 13.1047 108.776 15.0365Z"/><path class="w-systems" d="M139.866 9.78773C139.727 8.49658 139.147 7.49109 138.122 6.77149C137.107 6.05213 135.786 5.69222 134.158 5.69222C133.015 5.69222 132.034 5.86477 131.215 6.20965C130.399 6.55476 129.772 7.02292 129.34 7.61437C128.905 8.20582 128.683 8.88101 128.673 9.63992C128.673 10.2707 128.817 10.8177 129.101 11.281C129.397 11.7443 129.797 12.1385 130.299 12.4639C130.801 12.7792 131.359 13.0454 131.969 13.2622C132.582 13.4791 133.198 13.6614 133.818 13.8092L136.658 14.5191C137.801 14.7851 138.899 15.145 139.954 15.5984C141.018 16.0517 141.971 16.6235 142.808 17.3135C143.655 18.0035 144.326 18.8362 144.818 19.8121C145.311 20.788 145.559 21.9313 145.559 23.2423C145.559 25.0165 145.105 26.5787 144.199 27.9293C143.292 29.2697 141.98 30.3194 140.264 31.0785C138.559 31.8275 136.494 32.2022 134.07 32.2022C131.715 32.2022 129.668 31.8375 127.933 31.1079C126.21 30.3786 124.859 29.3141 123.883 27.9145C122.916 26.5146 122.396 24.8094 122.315 22.7987H127.713C127.792 23.8535 128.116 24.7306 128.687 25.4305C129.261 26.1304 130.003 26.6527 130.922 26.9978C131.847 27.3427 132.883 27.5153 134.026 27.5153C135.219 27.5153 136.262 27.3378 137.16 26.983C138.067 26.6183 138.777 26.1156 139.29 25.4749C139.801 24.8242 140.063 24.0653 140.072 23.1979C140.063 22.4094 139.832 21.7587 139.378 21.2462C138.925 20.7239 138.289 20.2902 137.47 19.9451C136.663 19.5903 135.717 19.275 134.632 18.999L131.188 18.1117C128.694 17.471 126.721 16.5002 125.273 15.1991C123.834 13.8881 123.115 12.1484 123.115 9.97994C123.115 8.19588 123.596 6.63364 124.563 5.29299C125.539 3.95257 126.865 2.91261 128.539 2.17336C130.216 1.42416 132.113 1.04967 134.232 1.04967C136.38 1.04967 138.263 1.42416 139.88 2.17336C141.506 2.91261 142.783 3.94262 143.711 5.26338C144.636 6.57442 145.115 8.08254 145.145 9.78773H139.866ZM153.122 40.26C152.391 40.26 151.718 40.2008 151.096 40.0826C150.485 39.9741 149.997 39.846 149.632 39.6982L150.874 35.5289C151.654 35.7555 152.348 35.8638 152.96 35.8541C153.571 35.8441 154.108 35.6519 154.57 35.2774C155.045 34.9127 155.442 34.3016 155.769 33.4441L156.227 32.2168L147.992 9.03367H153.668L158.903 26.1846H159.139L164.389 9.03367H170.082L160.987 34.4938C160.564 35.6963 160.001 36.7263 159.303 37.584C158.602 38.4514 157.744 39.1118 156.728 39.5652C155.725 40.0285 154.522 40.26 153.122 40.26ZM191.318 15.0365L186.437 15.5688C186.301 15.0758 186.058 14.6128 185.713 14.1788C185.378 13.7454 184.925 13.3954 184.353 13.1292C183.782 12.8632 183.081 12.7299 182.253 12.7299C181.141 12.7299 180.204 12.9714 179.445 13.4544C178.696 13.9374 178.326 14.5633 178.335 15.3321C178.326 15.9925 178.568 16.5298 179.061 16.9439C179.563 17.3577 180.391 17.6979 181.545 17.9639L185.417 18.792C187.566 19.2553 189.165 19.9895 190.208 20.995C191.262 22.0002 191.794 23.3161 191.806 24.9427C191.794 26.3719 191.376 27.6335 190.548 28.7275C189.731 29.8119 188.591 30.6594 187.134 31.2708C185.674 31.8819 183.999 32.1874 182.105 32.1874C179.327 32.1874 177.088 31.6057 175.393 30.4427C173.697 29.2697 172.689 27.6383 172.362 25.5487L177.581 25.0461C177.819 26.0712 178.321 26.8449 179.089 27.3675C179.859 27.8898 180.858 28.1509 182.091 28.1509C183.363 28.1509 184.383 27.8898 185.151 27.3675C185.931 26.8449 186.319 26.1994 186.319 25.4305C186.319 24.7798 186.067 24.2427 185.565 23.819C185.073 23.395 184.305 23.0698 183.259 22.8431L179.385 22.0298C177.208 21.5765 175.596 20.8125 174.551 19.7383C173.505 18.6539 172.989 17.2839 172.999 15.628C172.989 14.2283 173.369 13.0158 174.137 11.9907C174.916 10.9558 175.994 10.1574 177.375 9.59551C178.765 9.02396 180.366 8.73806 182.179 8.73806C184.841 8.73806 186.935 9.30476 188.464 10.4384C190.002 11.5718 190.953 13.1047 191.318 15.0365ZM207.142 9.03367V13.1736H194.087V9.03367H207.142ZM197.311 3.59265H202.664V24.9131C202.664 25.6327 202.77 26.1846 202.987 26.569C203.214 26.9435 203.51 27.1998 203.876 27.3379C204.239 27.4757 204.644 27.5449 205.088 27.5449C205.423 27.5449 205.728 27.5201 206.004 27.4708C206.29 27.4216 206.506 27.3772 206.654 27.3379L207.556 31.5219C207.271 31.6205 206.862 31.729 206.33 31.8472C205.807 31.9656 205.166 32.0345 204.408 32.0542C203.066 32.0937 201.859 31.8916 200.785 31.4482C199.71 30.9946 198.859 30.2949 198.227 29.3486C197.605 28.4023 197.3 27.2194 197.311 25.8001V3.59265ZM221.013 32.1874C218.735 32.1874 216.769 31.7142 215.112 30.7679C213.468 29.8119 212.2 28.4615 211.312 26.7168C210.426 24.9623 209.982 22.8972 209.982 20.5217C209.982 18.1858 210.426 16.1355 211.312 14.3711C212.21 12.5969 213.461 11.217 215.068 10.2314C216.676 9.23583 218.564 8.73806 220.731 8.73806C222.13 8.73806 223.451 8.96474 224.693 9.4181C225.945 9.86174 227.05 10.5517 228.005 11.4881C228.972 12.4244 229.731 13.6172 230.282 15.0661C230.834 16.5051 231.11 18.2202 231.11 20.2113V21.8524H212.496V18.245H225.979C225.97 17.2198 225.748 16.308 225.315 15.5095C224.881 14.7014 224.274 14.0655 223.495 13.6024C222.727 13.1391 221.83 12.9073 220.805 12.9073C219.711 12.9073 218.751 13.1736 217.923 13.7058C217.095 14.2283 216.449 14.9183 215.984 15.7758C215.531 16.6235 215.3 17.555 215.291 18.5702V21.7194C215.291 23.0402 215.531 24.1738 216.015 25.1201C216.498 26.0564 217.173 26.776 218.041 27.2786C218.908 27.7715 219.924 28.0179 221.087 28.0179C221.864 28.0179 222.57 27.9094 223.201 27.6927C223.83 27.466 224.379 27.1357 224.841 26.702C225.304 26.2683 225.655 25.7312 225.891 25.0905L230.89 25.6523C230.573 26.9731 229.972 28.1264 229.086 29.112C228.207 30.0879 227.085 30.8468 225.713 31.3889C224.344 31.9212 222.776 32.1874 221.013 32.1874ZM235.222 31.7438V9.03367H240.339V12.8926H240.605C241.077 11.5915 241.861 10.5763 242.955 9.84694C244.049 9.10769 245.356 8.73806 246.873 8.73806C248.411 8.73806 249.707 9.11254 250.761 9.86174C251.825 10.601 252.575 11.6113 253.01 12.8926H253.246C253.748 11.631 254.596 10.6255 255.788 9.87655C256.99 9.1174 258.415 8.73806 260.062 8.73806C262.151 8.73806 263.856 9.39844 265.176 10.7192C266.497 12.04 267.159 13.967 267.159 16.5002V31.7438H261.79V17.3283C261.79 15.9187 261.418 14.8887 260.668 14.2381C259.919 13.5777 259.003 13.2476 257.918 13.2476C256.627 13.2476 255.616 13.6517 254.886 14.4599C254.166 15.2583 253.808 16.2981 253.808 17.5795V31.7438H248.559V17.1065C248.559 15.9335 248.203 14.997 247.493 14.2973C246.794 13.5973 245.876 13.2476 244.743 13.2476C243.975 13.2476 243.274 13.4447 242.645 13.8388C242.013 14.2233 241.511 14.7703 241.137 15.4802C240.762 16.1799 240.575 16.998 240.575 17.9343V31.7438H235.222ZM290.12 15.0365L285.242 15.5688C285.103 15.0758 284.863 14.6128 284.518 14.1788C284.183 13.7454 283.729 13.3954 283.158 13.1292C282.584 12.8632 281.886 12.7299 281.058 12.7299C279.943 12.7299 279.008 12.9714 278.247 13.4544C277.5 13.9374 277.13 14.5633 277.14 15.3321C277.13 15.9925 277.371 16.5298 277.864 16.9439C278.368 17.3577 279.194 17.6979 280.348 17.9639L284.222 18.792C286.371 19.2553 287.967 19.9895 289.012 20.995C290.067 22.0002 290.599 23.3161 290.608 24.9427C290.599 26.3719 290.181 27.6335 289.352 28.7275C288.534 29.8119 287.396 30.6594 285.936 31.2708C284.479 31.8819 282.802 32.1874 280.91 32.1874C278.13 32.1874 275.893 31.6057 274.197 30.4427C272.502 29.2697 271.491 27.6383 271.167 25.5487L276.385 25.0461C276.621 26.0712 277.126 26.8449 277.894 27.3675C278.662 27.8898 279.663 28.1509 280.896 28.1509C282.166 28.1509 283.186 27.8898 283.956 27.3675C284.733 26.8449 285.124 26.1994 285.124 25.4305C285.124 24.7798 284.872 24.2427 284.37 23.819C283.877 23.395 283.107 23.0698 282.064 22.8431L278.19 22.0298C276.011 21.5765 274.399 20.8125 273.355 19.7383C272.31 18.6539 271.792 17.2839 271.801 15.628C271.792 14.2283 272.171 13.0158 272.941 11.9907C273.719 10.9558 274.799 10.1574 276.18 9.59551C277.567 9.02396 279.17 8.73806 280.984 8.73806C283.644 8.73806 285.739 9.30476 287.268 10.4384C288.804 11.5718 289.757 13.1047 290.12 15.0365Z"/></g></svg></span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#example">Example</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <div class="nav-mob">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="menu-txt">Menu</span></button>
     </div>
+    <a class="btn btn-primary" href="/audit">Get the free audit</a>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav class="wrap" aria-label="Mobile">
+      <a href="#how"><span>01</span>How it works</a>
+      <a href="#example"><span>02</span>Example</a>
+      <a href="#offer"><span>03</span>Free audit</a>
+      <a href="/contact"><span>04</span>Contact</a>
+      <div class="menu-cta"><a class="btn btn-primary" href="/audit">Get the free audit</a><a class="btn btn-ghost" href="tel:+18597773811">Call (859) 777-3811</a></div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 01 Hero + 03 Problem share one scroll story (desktop, motion allowed, scroll-driven CSS):
+     the story film starts beside the hero copy, expands to full width, then shrinks and parks on the
+     left of the Problem section. Phones, reduced motion and older browsers get the film inside Problem. -->
+<div class="story">
+  <div class="rail">
+    <div class="rail-in"><div class="float" id="float"></div></div>
+  </div>
+
+  <!-- 01 Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="copy">
+        <p class="label eyebrow rise" style="--d:0ms">(HVAC + plumbing &middot; Northern Kentucky and Cincinnati)</p>
+        <h1 aria-label="Technology that fits your business."><span aria-hidden="true"><span class="type-a">Technology that fits</span> <span class="type"><span class="type-txt">your business.</span><i class="caret"></i></span></span></h1>
+        <hr class="rule rise" style="--d:160ms">
+        <p class="lead rise" style="--d:240ms">We set up and run missed-call text-back for HVAC and plumbing shops. Calls ring your shop as usual. We step in only when nobody picks up.</p>
+        <div class="actions rise" style="--d:320ms">
+          <a class="btn btn-primary" href="/audit">Get the free audit</a>
+          <a class="btn btn-ghost" href="tel:+18597773811">Call (859) 777-3811</a>
+        </div>
+        <p class="note rise" style="--d:400ms">Free. Two logged test calls, one-page result.</p>
+      </div>
+      <div class="hero-spacer" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <div class="cinema" aria-hidden="true"></div>
+
+  <!-- 03 Problem -->
+  <section class="bg-linen problem" id="problem">
+    <div class="wrap problem-grid">
+      <div class="problem-copy">
+        <p class="label reveal">(The problem)</p>
+        <h2 class="reveal" style="--d:60ms">A missed call is a job that goes to the next shop.</h2>
+        <p class="lead reveal" style="--d:120ms">You&rsquo;re on a roof, under a sink, or off for the night. The caller doesn&rsquo;t wait.</p>
+      </div>
+      <div class="film-home">
+    <figure class="film">
+      <video id="film" poster="/media/caltis-story-poster.jpg" muted loop playsinline preload="none" aria-label="Story film: a plumber misses a call under a sink, then the caller gets a text back">
+        <source src="/media/caltis-story-film.webm" type="video/webm">
+        <source src="/media/caltis-story-film.mp4" type="video/mp4">
+      </video>
+      <button class="film-play" type="button" aria-label="Play the story film"><span></span></button>
+      <button class="film-sound" type="button" aria-pressed="false">Sound on</button>
+      <figcaption class="label">(Story film &middot; 42 s &middot; example, not a real customer)</figcaption>
+    </figure>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 05 How it works -->
+<section id="how">
+  <div class="wrap">
+    <div class="how-head"><div class="sec-head"><p class="label">(How it works)</p><h2>Set up once. Works every day.</h2></div>
+    <div class="dial dial-sm" aria-hidden="true">
+      <svg class="dial-svg" viewBox="-250 -250 500 500">
+        <circle class="dial-face" r="240"/>
+        <g class="ring"><g class="ticks"><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(0)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(6)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(12)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(18)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(24)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(30)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(36)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(42)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(48)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(54)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(60)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(66)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(72)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(78)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(84)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(90)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(96)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(102)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(108)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(114)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(120)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(126)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(132)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(138)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(144)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(150)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(156)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(162)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(168)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(174)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(180)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(186)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(192)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(198)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(204)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(210)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(216)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(222)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(228)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(234)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(240)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(246)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(252)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(258)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(264)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(270)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(276)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(282)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(288)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(294)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(300)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(306)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(312)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(318)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(324)"/><line x1="0" y1="-228" x2="0" y2="-212" transform="rotate(330)" class="maj"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(336)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(342)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(348)"/><line x1="0" y1="-228" x2="0" y2="-220" transform="rotate(354)"/></g></g>
+        <path class="needle" d="M0 -246 L7 -234 L-7 -234Z"/>
+        <circle class="halo" r="150"/>
+        <g class="burst" transform="translate(-122 -122) scale(4)"><g class="rays" fill="#FF6A00"><path style="--k:3" d="M33.5335 60.9933L27.5259 60.9993L29.2633 43.1801L31.7608 43.1777L33.5335 60.9933Z"/><path style="--k:4" d="M28.437 43.0719L25.5378 60.7405L19.7334 59.1914L26.0238 42.4277L28.437 43.0719Z"/><path style="--k:2" d="M41.3223 59.1705L35.5212 60.731L32.5874 43.0711L34.9996 42.4219L41.3223 59.1705Z"/><path style="--k:5" d="M25.254 42.1074L17.8798 58.4254L12.6743 55.4269L23.0903 40.8613L25.254 42.1074Z"/><path style="--k:1" d="M48.3742 55.3925L43.1747 58.4013L35.7705 42.1026L37.9329 40.8516L48.3742 55.3925Z"/><path style="--k:6" d="M22.4296 40.3532L11.0823 54.2083L6.83008 49.9644L20.6625 38.5898L22.4296 40.3532Z"/><path style="--k:0" d="M54.2076 49.9168L49.9637 54.169L38.5938 40.3426L40.3584 38.5742L54.2076 49.9168Z"/><path style="--k:7" d="M20.1565 37.9283L5.6079 48.3753L2.59912 43.1754L18.9061 35.7676L20.1565 37.9283Z"/><path style="--k:8" d="M18.5883 34.9962L1.83005 41.3225L0.269531 35.5211L17.9398 32.5859L18.5883 34.9962Z"/><path style="--k:9" d="M17.8295 29.2654L17.8318 31.7612L0.00566192 33.5346L0 27.5273L17.8295 29.2654Z"/><path style="--k:10" d="M18.5819 26.0287L17.9384 28.4396L0.259766 25.5388L1.80863 19.7344L18.5819 26.0287Z"/><path style="--k:11" d="M20.1459 23.0951L18.9005 25.2576L2.57422 17.8793L5.57268 12.6738L20.1459 23.0951Z"/><path style="--k:12" d="M22.4155 20.6682L20.6528 22.4342L6.79199 11.0819L11.0359 6.83008L22.4155 20.6682Z"/><path style="--k:18" d="M54.1692 11.0365L40.3364 22.4115L38.5693 20.6477L49.917 6.79297L54.1692 11.0365Z"/><path style="--k:13" d="M25.2352 18.9112L23.0758 20.161L12.6255 5.60839L17.8253 2.59961L25.2352 18.9112Z"/><path style="--k:17" d="M48.325 5.57268L37.9067 20.1416L35.7437 18.8955L43.1195 2.57422L48.325 5.57268Z"/><path style="--k:14" d="M28.4136 17.9425L26.0041 18.5907L19.6768 1.83005L25.4781 0.269531L28.4136 17.9425Z"/><path style="--k:16" d="M41.2664 1.80896L34.9731 18.5793L32.5615 17.9357L35.4621 0.259766L41.2664 1.80896Z"/><path style="--k:15" d="M31.7352 17.8295L29.2397 17.8318L27.4663 0.00599737L33.4735 0L31.7352 17.8295Z"/></g></g>
+      </svg>
+      <p class="dial-read"><span class="dot"></span><span class="dial-txt">Calibrated</span><span class="dial-deg">0.0&deg;</span></p>
+    </div>
+</div>
+    <div class="cards three">
+      <!-- VIDEO-READY: each .card-media can swap its scene for a small looping clip (see /media notes in the PR). -->
+      <div class="card reveal" data-anim style="--d:0ms">
+        <div class="card-media" aria-hidden="true"><div class="s1">
+          <div class="line"><span class="ic">&#9742;</span><div><b>(859) 555-0142</b><em>Your shop line. Same number.</em></div></div>
+          <div class="tog"><span>Text-back when a call is missed</span><i class="sw"></i></div>
+        </div></div>
+        <span class="n">01</span><h3>We set it up on your number</h3><p>We connect your existing line. Your crew learns nothing new.</p>
+      </div>
+      <div class="card reveal" data-anim style="--d:100ms">
+        <div class="card-media" aria-hidden="true"><div class="s2"><div class="tc"><b>Test call 1</b><em>Lunch</em><u></u></div><div class="tc t2"><b>Test call 2</b><em>After hours</em><u></u></div></div></div>
+        <span class="n">02</span><h3>We test it with real calls</h3><p>We place real test calls and check the text goes out and the alert lands.</p>
+      </div>
+      <div class="card reveal" data-anim style="--d:200ms">
+        <div class="card-media" aria-hidden="true"><div class="s3">
+          <div class="mini miss"><b>Missed call</b> 12:34 PM</div>
+          <div class="mini sent"><b>Text sent to caller</b> 12:35 PM</div>
+          <div class="mini alert"><b>Reply to you:</b> &ldquo;Water heater leaking.&rdquo;</div>
+        </div></div>
+        <span class="n">03</span><h3>It runs. You get every reply.</h3><p>Calls ring your shop as usual. When one is missed, the caller hears from your shop and you get the details.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 Example call log: plays in sequence when it scrolls into view (live HTML, no video needed).
+     Colour = who acted. Hover or focus an entry to light up the steps next to it. -->
+<section class="bg-linen" id="example">
+  <div class="wrap">
+    <p class="label reveal">(Example, not a real customer)</p>
+    <div class="sec-head reveal ex-head" style="--d:60ms"><h2>A missed call, start to finish.</h2><span class="loop-note" aria-hidden="true"><i></i>Plays on a loop</span></div>
+    <ul class="legend" aria-hidden="true"><li class="k-missed">Missed call</li><li class="k-sent">Sent by your shop</li><li class="k-reply">Caller</li><li class="k-alert">Alert to you</li><li class="k-booked">Booked</li></ul>
+    <div class="cards two demo">
+      <div class="card">
+        <p class="label">(Example &middot; the caller&rsquo;s phone)</p>
+        <div class="entry k-missed" tabindex="0" data-link="1" style="--i:0"><div class="meta"><time>12:34 PM</time><span class="who">Missed call</span></div><p>Your line rings out. Nobody picks up.</p></div>
+        <div class="entry k-sent" tabindex="0" data-link="0 2" style="--i:1"><div class="meta"><time>12:35 PM</time><span class="who">Text from [Shop]</span><span class="gap">+1 min</span></div><p>Hi, you just called [Shop]. We&rsquo;re on a job and missed you. Need a repair or a quote? Reply here. Reply STOP to opt out.</p></div>
+        <div class="entry k-reply" tabindex="0" data-link="1 3" style="--i:2"><div class="meta"><time>12:36 PM</time><span class="who">Caller</span></div><p><mark>Water heater leaking.</mark></p></div>
+      </div>
+      <div class="card">
+        <p class="label">(Example &middot; your phone)</p>
+        <div class="entry k-alert" tabindex="0" data-link="2 4" style="--i:3"><div class="meta"><time>12:36 PM</time><span class="who">Alert</span></div><p>Missed call, 12:34 PM. They replied: &ldquo;<mark>Water heater leaking.</mark>&rdquo; Tap to call back.</p></div>
+        <div class="entry k-booked" tabindex="0" data-link="3" style="--i:4"><div class="meta"><time>12:41 PM</time><span class="who">You</span><span class="gap">+5 min</span></div><p>Called back. <mark>Job booked for tomorrow, 8 AM.</mark></p></div>
+        <p class="foot entry" style="--i:5">Every missed call is logged with its timestamp, so you can see what came in and what was sent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 Offer -->
+<section id="offer">
+  <div class="wrap">
+    <p class="label reveal">(Start here)</p>
+    <div class="sec-head reveal" style="--d:60ms"><h2>Start with a free missed-call audit.</h2></div>
+    <!-- EXPLAINER CLIP (add when the file exists): short muted loop, played only while visible.
+    <div class="media-band" data-video data-webm="/media/explainer.webm" data-mp4="/media/explainer.mp4"><img src="/media/explainer-poster.webp" alt="" width="1184" height="500"></div>
+    -->
+    <div class="flow reveal" id="flow" style="--d:100ms">
+      <p class="label">(How the audit works &middot; tap a step)</p>
+      <div class="steps" role="tablist" aria-label="Free audit steps">
+        <button class="step on" role="tab" aria-selected="true" aria-controls="flow-panel" data-i="0" id="st0"><span class="dot">1</span><b>Lunch call</b></button>
+        <button class="step" role="tab" aria-selected="false" aria-controls="flow-panel" data-i="1" id="st1" tabindex="-1"><span class="dot">2</span><b>After-hours call</b></button>
+        <button class="step" role="tab" aria-selected="false" aria-controls="flow-panel" data-i="2" id="st2" tabindex="-1"><span class="dot">3</span><b>Did a text go out?</b></button>
+        <button class="step" role="tab" aria-selected="false" aria-controls="flow-panel" data-i="3" id="st3" tabindex="-1"><span class="dot">4</span><b>One-page result</b></button>
+      </div>
+      <p class="detail" id="flow-panel" role="tabpanel" aria-live="polite" aria-labelledby="st0">We call your main line around midday and log whether a person picks up.</p>
+    </div>
+    <div class="cards two">
+      <div class="card fill">
+        <h3>Free missed-call audit</h3>
+        <p>We call your shop twice, once at lunch and once after hours. You get a one-page log of what happened. No card needed.</p>
+        <a class="btn btn-primary" href="/audit">Get the free audit</a>
+      </div>
+      <div class="card">
+        <h3>Lead Rescue, if the audit shows a gap</h3>
+        <p>We set it up and run it for you, and test it before it goes live. Month to month. We share the price on the call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 Trust points -->
+<section class="bg-linen">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Local, owner-run, and easy to leave.</h2></div>
+    <!-- Place tiles: real CC0 photos from Wikimedia Commons (Covington: w_lemay; Cincinnati: Packer1028). Cold Spring has no usable free photo yet, so it is a code-drawn locator. Slow drift keeps them alive. -->
+    <div class="places">
+      <figure class="place reveal" style="--d:0ms" tabindex="0"><div class="ph p1 pin" aria-hidden="true"><svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><g class="grid"><path d="M0 45H400M0 90H400M0 135H400M0 180H400M80 0V225M160 0V225M240 0V225M320 0V225"/></g><path class="river" d="M-10 40 C 80 70, 140 20, 230 48 S 360 30, 410 62"/><circle class="ping" cx="250" cy="122" r="10"/><circle class="dot" cx="250" cy="122" r="6"/></svg><span class="coord">39.02&deg; N &middot; 84.44&deg; W</span></div><figcaption><b>Cold Spring, KY</b><span>Where we are based</span></figcaption></figure>
+      <figure class="place reveal" style="--d:100ms" tabindex="0"><div class="ph p2"><img src="/img/places/northern-kentucky.jpg" alt="Brick homes on 6th Street in MainStrasse Village, Covington" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption><b>Northern Kentucky</b><span>Boone, Kenton and Campbell counties</span></figcaption></figure>
+      <figure class="place reveal" style="--d:200ms" tabindex="0"><div class="ph p3"><img src="/img/places/cincinnati.jpg" alt="The Ohio River and the Cincinnati riverfront from the Taylor-Southgate Bridge" width="1280" height="720" loading="lazy" decoding="async"></div><figcaption><b>Cincinnati</b><span>Just across the river</span></figcaption></figure>
+    </div>
+    <div class="cards three">
+      <div class="card reveal" style="--d:0ms"><h3>Based in Cold Spring, Kentucky</h3><p>A local company, not a call center.</p></div>
+      <div class="card reveal" style="--d:100ms"><h3>Month to month, cancel anytime</h3><p>No long contract and no lock-in.</p></div>
+      <div class="card reveal" style="--d:200ms"><h3>Tested before it goes live</h3><p>We run real test calls before your first customer does.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 Closing CTA: copy + example phone on the left, quick form on the right -->
+<section class="closing">
+  <div class="wrap closing-grid">
+    <div class="closing-copy">
+      <h2 class="reveal">Find out how many calls you miss.</h2>
+      <p class="lead reveal" style="--d:80ms">Two logged test calls, one-page result. Free.</p>
+      <div class="actions reveal" style="--d:160ms">
+        <a class="btn btn-ghost btn-onDark" href="tel:+18597773811">Call (859) 777-3811</a>
+      </div>
+      <div class="phone-wrap">
+        <div class="phone" id="phone" role="group" aria-label="Example text-back. Tap a reply to see what happens.">
+          <span class="island" aria-hidden="true"></span>
+          <div class="screen">
+            <div class="status" aria-hidden="true"><span>12:35</span><span class="ic"><svg viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="6" rx="1"/><rect x="10" y="2.5" width="3" height="8.5" rx="1"/><rect x="15" y="0" width="3" height="11" rx="1"/></svg><svg viewBox="0 0 16 11"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.3-1.4A10.3 10.3 0 0 0 8 .3 10.3 10.3 0 0 0 .7 3.2L2 4.6a8.5 8.5 0 0 1 6-2.4zm0 3.7c1.3 0 2.5.5 3.4 1.3l1.3-1.4A6.6 6.6 0 0 0 8 4a6.6 6.6 0 0 0-4.7 1.8l1.3 1.4c.9-.8 2.1-1.3 3.4-1.3zM8 8a1.6 1.6 0 1 0 0 3.2A1.6 1.6 0 0 0 8 8z"/></svg><svg viewBox="0 0 27 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" opacity=".4"/><rect x="2.2" y="2.2" width="16" height="7.6" rx="1.8"/><path d="M24.5 4v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" opacity=".5"/></svg></span></div>
+            <div class="toast" aria-live="polite"><span class="app" aria-hidden="true"><svg viewBox="0 0 61 61"><g fill="#fff"><path style="--k:3" d="M33.5335 60.9933L27.5259 60.9993L29.2633 43.1801L31.7608 43.1777L33.5335 60.9933Z"/><path style="--k:4" d="M28.437 43.0719L25.5378 60.7405L19.7334 59.1914L26.0238 42.4277L28.437 43.0719Z"/><path style="--k:2" d="M41.3223 59.1705L35.5212 60.731L32.5874 43.0711L34.9996 42.4219L41.3223 59.1705Z"/><path style="--k:5" d="M25.254 42.1074L17.8798 58.4254L12.6743 55.4269L23.0903 40.8613L25.254 42.1074Z"/><path style="--k:1" d="M48.3742 55.3925L43.1747 58.4013L35.7705 42.1026L37.9329 40.8516L48.3742 55.3925Z"/><path style="--k:6" d="M22.4296 40.3532L11.0823 54.2083L6.83008 49.9644L20.6625 38.5898L22.4296 40.3532Z"/><path style="--k:0" d="M54.2076 49.9168L49.9637 54.169L38.5938 40.3426L40.3584 38.5742L54.2076 49.9168Z"/><path style="--k:7" d="M20.1565 37.9283L5.6079 48.3753L2.59912 43.1754L18.9061 35.7676L20.1565 37.9283Z"/><path style="--k:8" d="M18.5883 34.9962L1.83005 41.3225L0.269531 35.5211L17.9398 32.5859L18.5883 34.9962Z"/><path style="--k:9" d="M17.8295 29.2654L17.8318 31.7612L0.00566192 33.5346L0 27.5273L17.8295 29.2654Z"/><path style="--k:10" d="M18.5819 26.0287L17.9384 28.4396L0.259766 25.5388L1.80863 19.7344L18.5819 26.0287Z"/><path style="--k:11" d="M20.1459 23.0951L18.9005 25.2576L2.57422 17.8793L5.57268 12.6738L20.1459 23.0951Z"/><path style="--k:12" d="M22.4155 20.6682L20.6528 22.4342L6.79199 11.0819L11.0359 6.83008L22.4155 20.6682Z"/><path style="--k:18" d="M54.1692 11.0365L40.3364 22.4115L38.5693 20.6477L49.917 6.79297L54.1692 11.0365Z"/><path style="--k:13" d="M25.2352 18.9112L23.0758 20.161L12.6255 5.60839L17.8253 2.59961L25.2352 18.9112Z"/><path style="--k:17" d="M48.325 5.57268L37.9067 20.1416L35.7437 18.8955L43.1195 2.57422L48.325 5.57268Z"/><path style="--k:14" d="M28.4136 17.9425L26.0041 18.5907L19.6768 1.83005L25.4781 0.269531L28.4136 17.9425Z"/><path style="--k:16" d="M41.2664 1.80896L34.9731 18.5793L32.5615 17.9357L35.4621 0.259766L41.2664 1.80896Z"/><path style="--k:15" d="M31.7352 17.8295L29.2397 17.8318L27.4663 0.00599737L33.4735 0L31.7352 17.8295Z"/></g></svg></span><div><b>Caltis &middot; alert to you</b><span class="toast-txt">New reply from a missed call</span></div></div>
+            <div class="ph-bar"><span class="ph-av" aria-hidden="true">S</span><p class="ph-head">[Your shop] &rsaquo;</p></div>
+            <div class="chat" aria-live="polite">
+              <p class="when">Today 12:34 PM</p>
+              <p class="sys missed">Missed call to [Your shop]</p>
+            </div>
+            <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="chips" hidden>
+              <p class="label">Tap to reply</p>
+              <button type="button" data-r="Water heater leaking.">Water heater leaking</button>
+              <button type="button" data-r="No heat since last night.">No heat</button>
+              <button type="button" data-r="Need a quote for a new unit.">Need a quote</button>
+            </div>
+            <div class="inputbar" aria-hidden="true"><span>Text Message</span><i></i></div>
+            <div class="homebar" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <form class="quick reveal" style="--d:120ms" name="audit-quick" method="POST" action="/thanks" data-netlify="true" data-netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="audit-quick">
+      <p class="hp"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <p class="step">Get the free audit</p>
+      <div class="field"><label for="q-name">Your name</label><input id="q-name" type="text" name="contact-name" autocomplete="name" required></div>
+      <div class="field"><label for="q-shop">Shop name</label><input id="q-shop" type="text" name="business-name" autocomplete="organization" required></div>
+      <div class="field"><label for="q-phone">Phone (we test this line)</label><input id="q-phone" type="tel" name="phone" autocomplete="tel" required></div>
+      <label class="consent" for="q-consent">
+        <input type="checkbox" id="q-consent" name="sms-consent" value="yes">
+        <span>I agree to receive appointment and service text messages from Caltis Systems LLC at the phone number provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms of Service</a>.</span>
+      </label>
+      <button class="btn btn-primary" type="submit">Get the free audit</button>
+      <p class="fine">Prefer to pick a time? <a href="/audit">Open the booking page</a>.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- 19 Footer -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div><a href="/" aria-label="Caltis Systems home"><img src="/img/caltis-lockup.svg" alt="Caltis Systems" width="148" height="24"></a></div>
+      <div><h3>Caltis Systems LLC</h3><p>Cold Spring, KY 41076</p></div>
+      <div><h3>Contact</h3><p><a href="tel:+18597773811">(859) 777-3811</a><br><a href="mailto:nasar@caltisystems.com">nasar@caltisystems.com</a></p></div>
+      <div><h3>Legal</h3><p><a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/sms-opt-in">SMS opt-in</a></p></div>
+    </div>
+    <p class="legal">&copy; 2026 CALTIS SYSTEMS LLC. All rights reserved. Area photos: w_lemay and Packer1028, Wikimedia Commons (CC0).</p>
+  </div>
+</footer>
+
+<!-- Sticky mobile bar: phones only -->
+<div class="sticky" role="region" aria-label="Quick actions">
+  <a class="btn btn-primary" href="/audit">Get the free audit</a>
+  <a class="btn btn-ghost" href="tel:+18597773811">Call</a>
+</div>
+
 </body>
 </html>
